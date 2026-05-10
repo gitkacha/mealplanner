@@ -1,0 +1,60 @@
+# --- DEEPSEEK COST OPTIMISATION ---
+
+# 1. Heaviest Token Wasters (Dependencies)
+node_modules/
+bower_components/
+vendor/
+packages/
+venv/
+.venv/
+env/
+
+# 2. Frequent Churn Files (Breaks Context Caching)
+*.log
+*.tmp
+*.temp
+.cache/
+.npm/
+.eslintcache
+.stylelintcache
+.prettiercache
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 3. Build Artifacts (DeepSeek doesn't need to read minified code)
+dist/
+build/
+out/
+.next/
+.nuxt/
+target/
+bin/
+obj/
+*.min.js
+*.min.css
+*.map
+
+# 4. Binary & Large Assets (Huge token cost)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.ico
+*.pdf
+*.zip
+*.tar.gz
+*.mp4
+*.mp3
+*.sql
+*.csv
+*.json
+
+# 5. IDE & OS Noise
+.git/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
